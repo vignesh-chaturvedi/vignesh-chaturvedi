@@ -6,6 +6,7 @@ Rust and TypeScript engineer building on Solana and Hyperliquid. I build infrast
 
 ## Projects
 
+- **[Relayscope](https://github.com/vignesh-chaturvedi/relayscope)**: a real-time tracker for the Donation Relay program on Solana, in Rust. It follows every donation from donor to payout, checks that every epoch balances, and powers a live OBS overlay and signed webhooks. It has checked more than 49,000 paid epochs on mainnet with 0 failures. [45-second demo](https://vignesh-chaturvedi.github.io/relayscope/)
 - **[BudgetRail](https://github.com/vignesh-chaturvedi/BudgetRail)**: capped, expiring and instantly revocable USDC spending for AI agents that pay over x402 on Solana. Built on the native Subscriptions Program, with no custom on-chain program. Awarded a Superteam Agentic Engineering Grant. [Live demo](https://budgetrail.onrender.com)
 - **[Gapless](https://github.com/vignesh-chaturvedi/gapless)**: exactly-once Yellowstone gRPC for Solana, in Rust. When the stream drops, it resumes at the right slot, removes duplicates and checks the recovered window against RPC. In a live mainnet outage it replayed a 56-slot gap and verified 2,668 of 2,668 transactions. [3-minute demo](https://youtu.be/KY3xxI0dZF0)
 - **[Telltale](https://github.com/vignesh-chaturvedi/telltale)**: live safety grades for every Hyperliquid perp market, core and HIP-3, with alerts for the conditions behind past losses. Running at [telltale.markets](https://telltale.markets) since September 30, 2026.
