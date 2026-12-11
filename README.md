@@ -2,7 +2,7 @@
 
 Rust and TypeScript engineer building on Solana and Hyperliquid. I build infrastructure that proves its own work: spending limits that hold on-chain, data streams that check they missed nothing, and market risk grades that show the numbers behind them.
 
-[@vitwts on X](https://x.com/vitwts) · [Superteam Agentic Engineering Grant](https://superteam.fun/earn/grants/agentic-engineering) for BudgetRail · [2nd place in Solami’s live Solana data track](https://superteam.fun/earn/listing/build-something-live-on-solana-data) for Gapless · 49 merged upstream pull requests in projects including Agave, NautilusTrader, rust-lang/libc and Supabase
+[@vitwts on X](https://x.com/vitwts) · [Superteam Agentic Engineering Grant](https://superteam.fun/earn/grants/agentic-engineering) for BudgetRail · [2nd place in Solami’s live Solana data track](https://superteam.fun/earn/listing/build-something-live-on-solana-data) for Gapless
 
 ## Projects
 
@@ -19,25 +19,14 @@ Agent safety: [Divergence](https://github.com/vignesh-chaturvedi/divergence) fin
 
 ## Merged upstream
 
-<a href="https://github.com/rayfish/rayfish/pull/236">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/rayfish-patch-mobile-dark.png">
-    <source media="(max-width: 600px)" srcset="./assets/rayfish-patch-mobile-light.png">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/rayfish-patch-dark.png">
-    <img src="./assets/rayfish-patch-light.png" width="720" alt="Rayfish pull request #236, merged. Evicting the oldest incomplete packet kept later packets moving. In the PR simulation at 1% fragment loss, delivery rose from 16.9% to 98.0%.">
-  </picture>
-</a>
+**49 merged PRs across 13 projects**
+
+- **Rayfish** raised simulated packet delivery from 16.9% to 98.0% at 1% fragment loss. [#236](https://github.com/rayfish/rayfish/pull/236)
+- **Agave** fixed `ledger-tool program run`. [#16695](https://github.com/anza-xyz/agave/pull/16695)
+- **NautilusTrader** fixed price and size precision for Hyperliquid outcome markets. [#5266](https://github.com/nautechsystems/nautilus_trader/pull/5266)
 
 <details>
-<summary>Rayfish #236 in detail</summary>
-
-**Failure.** Incomplete packets could fill the reassembly table and block later packets.
-
-**Fix.** When the reassembly budget fills up, evict the oldest incomplete packet from the same connection to make room for a new one.
-
-**Result.** At 1% fragment loss in the PR's simulation, packet delivery rose from 16.9% to 98.0%. [Read the merged PR and test results](https://github.com/rayfish/rayfish/pull/236).
-
-</details>
+<summary>All contributions</summary>
 
 | Project | Merged | Highlights |
 | --- | ---: | --- |
@@ -54,3 +43,5 @@ Agent safety: [Divergence](https://github.com/vignesh-chaturvedi/divergence) fin
 | [HoloViz Lumen](https://github.com/holoviz/lumen/pulls?q=is%3Apr+is%3Amerged+author%3Avignesh-chaturvedi) | 4 | [#2145](https://github.com/holoviz/lumen/pull/2145): flag placeholder numbers only outside a column's value range |
 | [HoloViz Panel](https://github.com/holoviz/panel/pulls?q=is%3Apr+is%3Amerged+author%3Avignesh-chaturvedi) | 2 | [#8784](https://github.com/holoviz/panel/pull/8784): configure the Pyodide CDN with `PANEL_PYODIDE_CDN_ROOT` |
 | [agent-router](https://github.com/theagentrouter/agent-router/pulls?q=is%3Apr+is%3Amerged+author%3Avignesh-chaturvedi) | 1 | [#2664](https://github.com/theagentrouter/agent-router/pull/2664): charge per-tenant token cost for Distinct bucket rules |
+
+</details>
